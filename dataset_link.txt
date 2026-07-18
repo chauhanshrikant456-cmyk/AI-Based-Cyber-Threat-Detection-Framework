@@ -1,0 +1,4 @@
+CICIDS2017 dataset download page:
+https://www.unb.ca/cic/datasets/ids-2017.html
+
+Use the Machine Learning CSV files and place downloaded csv files into data/raw/ before running preprocessing.
