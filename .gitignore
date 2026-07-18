@@ -17,6 +17,6 @@ models/*.pkl
 outputs/*.png
 outputs/*.json
 reports/*.pdf
-screenshots/*
+# screenshots/*
 .ipynb_checkpoints/
 pytest_cache/
